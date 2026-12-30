@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software version when using the simulation or reference counts."
+type: software
+title: "Rhodamine B insertion into elliptical carbon nanotube pores"
+authors:
+  - family-names: Sharma
+    given-names: Gaurav
+version: "1.0.0"
+repository-code: "https://github.com/gs-stanford/cnt-rhb-monte-carlo"
+keywords:
+  - Monte Carlo
+  - carbon nanotubes
+  - nanofiltration
+  - steric exclusion
